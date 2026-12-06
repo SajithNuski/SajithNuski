@@ -75,10 +75,6 @@ const sajith = {
 
 ![Streak](https://streak-stats.demolab.com/?user=SajithNuski&theme=dark&hide_border=true&background=0d1117&ring=a78bfa&fire=a78bfa&currStreakLabel=c4b5fd)
 
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SajithNuski&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=a78bfa)
-
-![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SajithNuski&theme=github_dark)
-
 ---
 
 ## 🎯 Current Focus
