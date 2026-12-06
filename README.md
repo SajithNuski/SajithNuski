@@ -53,15 +53,23 @@ const sajith = {
 
 ---
 
-## 🖥️ Workspace
+<h2>Proof at a glance</h2>
 
-<p>
-  <img src="https://img.shields.io/badge/AMD-Ryzen_7_3800X-ED1C24?style=for-the-badge&logo=amd&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NVIDIA-GTX_1650-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Windows_11-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>26</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>3</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>711</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>2</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=sajithnuski&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F159917178%3Fu%3D4f0394ceaababb55156218b16e61436f49a8d1ba%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=sajithnuski&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F159917178%3Fu%3D4f0394ceaababb55156218b16e61436f49a8d1ba%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Sajith_Nuski GitHub proof metrics" />
+</picture>
 </p>
-
----
 
 ### 🧩 Contribution Graph
 
