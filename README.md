@@ -53,6 +53,25 @@ const sajith = {
 
 ---
 
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=sajithnuski&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F159917178%3Fu%3D4f0394ceaababb55156218b16e61436f49a8d1ba%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=sajithnuski&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F159917178%3Fu%3D4f0394ceaababb55156218b16e61436f49a8d1ba%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Sajith_Nuski technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>57% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>28% of public code</sub></td>
+<td width="20%" align="center"><strong>PHP</strong><br /><sub>7% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>6% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>2% of public code</sub></td>
+</tr>
+</table>
+
 <h2>Proof at a glance</h2>
 
 <table width="100%">
